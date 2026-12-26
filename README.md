@@ -2,6 +2,8 @@ Aspiring Backend Dev
 
 Learning on Boot.Dev
 
+[![Boot.dev Build Asteroids using Python and Pygame certificate](https://api.boot.dev/v1/static/certificate/94b0fc5f-9669-4866-aaba-f5ba352323d5)](https://www.boot.dev/certificates/94b0fc5f-9669-4866-aaba-f5ba352323d5)
+
 [![Boot.dev Learn Object Oriented Programming in Python certificate](https://api.boot.dev/v1/static/certificate/9aae993b-ea1d-4ac5-9ca6-1fc4e7d77846)](https://www.boot.dev/certificates/9aae993b-ea1d-4ac5-9ca6-1fc4e7d77846)
 
 [![Boot.dev Learn Git certificate](https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/870615c9-6519-4ef9-adff-2fabe201d972.jpeg?v=1793217609)](https://www.boot.dev/certificates/870615c9-6519-4ef9-adff-2fabe201d972)
